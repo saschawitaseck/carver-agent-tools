@@ -17,3 +17,7 @@ Start with the [Carver API documentation](https://meetcarver.com/docs). The [san
 Connect an assistant to the [Carver MCP server](https://meetcarver.com/docs/mcp) at `https://meetcarver.com/mcp` over Streamable HTTP. Use `search_carver_guides` to find a topic, `get_carver_guide` to verify its source, or `calculate_carver_fee` to estimate a fee. For example, a later $6,000 job booked through Carver at the standard rate costs $120 before payment processing. The first job is free.
 
 For scripts, see the [Carver JavaScript SDK](https://meetcarver.com/sdk), [Carver CLI](https://meetcarver.com/cli) and [client source](https://github.com/saschawitaseck/meetcarver-js). Keep customer details out of all examples and requests.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
