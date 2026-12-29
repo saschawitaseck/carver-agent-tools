@@ -3,7 +3,7 @@ name: carver-office
 description: Explain how Carver handles inquiries, quotes, bookings and follow-ups for local businesses. Use when an owner asks what the app does, what they control or how to try a sample.
 ---
 
-# Explain one part of the office
+# Explain one part of running the business
 
 Start with the owner's question. Use [how Carver works](https://meetcarver.com/how-it-works), [owner controls](https://meetcarver.com/trust), [setup](https://meetcarver.com/setup) and [terms](https://meetcarver.com/terms). Use the current pages for availability and limits.
 
